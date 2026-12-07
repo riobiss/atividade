@@ -1,21 +1,21 @@
-const idadeCliente = 28;
-const rendaMensal = 3500;
-const valorDoEmprestimo = 12000;
-const quantidadeDeParcelas = 24;
-const possuiRestricoesFinanceiras = false;
-const possuiEmpregoFormal = true;
-const possuiRendaComprovada = true;
+let idadeCliente = 28;
+let rendaMensal = 3500;
+let valorDoEmprestimo = 12000;
+let quantidadeDeParcelas = 24;
+let possuiRestricoesFinanceiras = false;
+let possuiEmpregoFormal = true;
+let possuiRendaComprovada = true;
 
-const valorDaParcela = valorDoEmprestimo / quantidadeDeParcelas;
-const percentualComprometimentoDaRenda = (valorDaParcela / rendaMensal) * 100;
-const valorMaximoDaParcela = rendaMensal * 0.3;
+let valorDaParcela = valorDoEmprestimo / quantidadeDeParcelas;
+let percentualComprometimentoDaRenda = (valorDaParcela / rendaMensal) * 100;
+let valorMaximoDaParcela = rendaMensal * 0.3;
 
-const idadePermitida = idadeCliente >= 18 && idadeCliente <= 65;
-const rendaSuficiente = rendaMensal >= 2000;
-const parcelaPermitida = valorDaParcela <= valorMaximoDaParcela;
-const naoPossuiRestricoes = !possuiRestricoesFinanceiras;
-const possuiRendaOuEmprego = possuiEmpregoFormal || possuiRendaComprovada;
-const emprestimoPodeSerAprovado =
+let idadePermitida = idadeCliente >= 18 && idadeCliente <= 65;
+let rendaSuficiente = rendaMensal >= 2000;
+let parcelaPermitida = valorDaParcela <= valorMaximoDaParcela;
+let naoPossuiRestricoes = !possuiRestricoesFinanceiras;
+let possuiRendaOuEmprego = possuiEmpregoFormal || possuiRendaComprovada;
+let emprestimoPodeSerAprovado =
   idadePermitida &&
   rendaSuficiente &&
   parcelaPermitida &&

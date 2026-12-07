@@ -1,6 +1,6 @@
-const valor1 = 10;
-const valor2 = "10";
-const valor3 = 20;
+let valor1 = 10;
+let valor2 = "10";
+let valor3 = 20;
 
 console.log("valor1 == valor2:", valor1 == valor2);
 console.log("valor1 === valor2:", valor1 === valor2);

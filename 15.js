@@ -1,29 +1,29 @@
-const precoUnitario = 120;
-const quantidadeSolicitada = 3;
-const quantidadeEmEstoque = 10;
-const percentualDesconto = 10;
-const valorFrete = 25;
-const saldoDisponivel = 400;
-const clienteAutenticado = true;
-const contaBloqueada = false;
-const clientePremium = false;
-const enderecoValido = true;
-const pagamentoAutorizado = true;
+let precoUnitario = 120;
+let quantidadeSolicitada = 3;
+let quantidadeEmEstoque = 10;
+let percentualDesconto = 10;
+let valorFrete = 25;
+let saldoDisponivel = 400;
+let clienteAutenticado = true;
+let contaBloqueada = false;
+let clientePremium = false;
+let enderecoValido = true;
+let pagamentoAutorizado = true;
 
-const subtotal = precoUnitario * quantidadeSolicitada;
-const valorDoDesconto = subtotal * (percentualDesconto / 100);
-const subtotalComDesconto = subtotal - valorDoDesconto;
-const totalSemFrete = subtotalComDesconto;
-const totalComFrete = subtotalComDesconto + valorFrete;
+let subtotal = precoUnitario * quantidadeSolicitada;
+let valorDoDesconto = subtotal * (percentualDesconto / 100);
+let subtotalComDesconto = subtotal - valorDoDesconto;
+let totalSemFrete = subtotalComDesconto;
+let totalComFrete = subtotalComDesconto + valorFrete;
 
-const temFreteGratis = subtotalComDesconto >= 300 || clientePremium;
-const valorFreteAplicado = valorFrete * !temFreteGratis;
-const totalDoPedido = subtotalComDesconto + valorFreteAplicado;
+let temFreteGratis = subtotalComDesconto >= 300 || clientePremium;
+let valorFreteAplicado = valorFrete * !temFreteGratis;
+let totalDoPedido = subtotalComDesconto + valorFreteAplicado;
 
-const quantidadeEhValida = quantidadeSolicitada > 0;
-const estoqueEhSuficiente = quantidadeSolicitada <= quantidadeEmEstoque;
-const saldoEhSuficiente = saldoDisponivel >= totalDoPedido;
-const pedidoPodeSerFinalizado =
+let quantidadeEhValida = quantidadeSolicitada > 0;
+let estoqueEhSuficiente = quantidadeSolicitada <= quantidadeEmEstoque;
+let saldoEhSuficiente = saldoDisponivel >= totalDoPedido;
+let pedidoPodeSerFinalizado =
   clienteAutenticado &&
   !contaBloqueada &&
   quantidadeEhValida &&
@@ -43,7 +43,7 @@ console.log("Total a pagar: R$", totalDoPedido.toFixed(2));
 console.log("Pedido válido:", pedidoPodeSerFinalizado);
 
 // Testes: uma condição de falha por cenário.
-const pedidoComEstoqueInsuficiente =
+let pedidoComEstoqueInsuficiente =
   clienteAutenticado &&
   !contaBloqueada &&
   11 > 0 &&
@@ -51,7 +51,7 @@ const pedidoComEstoqueInsuficiente =
   enderecoValido &&
   pagamentoAutorizado &&
   saldoEhSuficiente;
-const pedidoComClienteNaoAutenticado =
+let pedidoComClienteNaoAutenticado =
   false &&
   !contaBloqueada &&
   quantidadeEhValida &&
@@ -59,7 +59,7 @@ const pedidoComClienteNaoAutenticado =
   enderecoValido &&
   pagamentoAutorizado &&
   saldoEhSuficiente;
-const pedidoComContaBloqueada =
+let pedidoComContaBloqueada =
   clienteAutenticado &&
   !true &&
   quantidadeEhValida &&
@@ -67,7 +67,7 @@ const pedidoComContaBloqueada =
   enderecoValido &&
   pagamentoAutorizado &&
   saldoEhSuficiente;
-const pedidoComSaldoInsuficiente =
+let pedidoComSaldoInsuficiente =
   clienteAutenticado &&
   !contaBloqueada &&
   quantidadeEhValida &&
@@ -75,7 +75,7 @@ const pedidoComSaldoInsuficiente =
   enderecoValido &&
   pagamentoAutorizado &&
   300 >= totalDoPedido;
-const pedidoComPagamentoNaoAutorizado =
+let pedidoComPagamentoNaoAutorizado =
   clienteAutenticado &&
   !contaBloqueada &&
   quantidadeEhValida &&
@@ -83,7 +83,7 @@ const pedidoComPagamentoNaoAutorizado =
   enderecoValido &&
   false &&
   saldoEhSuficiente;
-const pedidoComEnderecoInvalido =
+let pedidoComEnderecoInvalido =
   clienteAutenticado &&
   !contaBloqueada &&
   quantidadeEhValida &&

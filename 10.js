@@ -1,15 +1,15 @@
-const emailCadastrado = "admin@sistema.com";
-const senhaCadastrada = "123456";
+let emailCadastrado = "admin@sistema.com";
+let senhaCadastrada = "123456";
 
-const emailInformado = "admin@sistema.com";
-const senhaInformada = "123456";
-const contaAtiva = true;
+let emailInformado = "admin@sistema.com";
+let senhaInformada = "123456";
+let contaAtiva = true;
 
-const acessoAutorizado =
+let acessoAutorizado =
   emailInformado === emailCadastrado && senhaInformada === senhaCadastrada && contaAtiva;
 
-const senhaInformadaIncorreta = "senha-incorreta";
-const acessoComSenhaIncorreta =
+let senhaInformadaIncorreta = "senha-incorreta";
+let acessoComSenhaIncorreta =
   emailInformado === emailCadastrado && senhaInformadaIncorreta === senhaCadastrada && contaAtiva;
 
 console.log("Acesso com credenciais corretas:", acessoAutorizado);

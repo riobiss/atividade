@@ -1,20 +1,20 @@
-const cupomDisponivel = "FULLSTACK20";
-const cupomInformado = "FULLSTACK20";
-const valorDaCompra = 250;
-const percentualDoCupom = 20;
-const cupomEstaAtivo = true;
-const cupomFoiUsadoAnteriormente = false;
+let cupomDisponivel = "FULLSTACK20";
+let cupomInformado = "FULLSTACK20";
+let valorDaCompra = 250;
+let percentualDoCupom = 20;
+let cupomEstaAtivo = true;
+let cupomFoiUsadoAnteriormente = false;
 
-const codigoEstaCorreto = cupomInformado === cupomDisponivel;
-const compraAtingeValorMinimo = valorDaCompra >= 150;
-const clientePodeUsarCupom =
+let codigoEstaCorreto = cupomInformado === cupomDisponivel;
+let compraAtingeValorMinimo = valorDaCompra >= 150;
+let clientePodeUsarCupom =
   codigoEstaCorreto &&
   compraAtingeValorMinimo &&
   cupomEstaAtivo &&
   !cupomFoiUsadoAnteriormente;
 
-const valorDoDesconto = valorDaCompra * (percentualDoCupom / 100);
-const valorPromocional = valorDaCompra - valorDoDesconto;
+let valorDoDesconto = valorDaCompra * (percentualDoCupom / 100);
+let valorPromocional = valorDaCompra - valorDoDesconto;
 
 console.log("Valor original: R$", valorDaCompra.toFixed(2));
 console.log("Valor do desconto: R$", valorDoDesconto.toFixed(2));

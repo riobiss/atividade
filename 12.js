@@ -1,13 +1,13 @@
-const perfil = "editor";
-const usuarioAutenticado = true;
-const usuarioBloqueado = false;
+let perfil = "editor";
+let usuarioAutenticado = true;
+let usuarioBloqueado = false;
 
-const podeVisualizar = usuarioAutenticado && !usuarioBloqueado;
-const podeEditar =
+let podeVisualizar = usuarioAutenticado && !usuarioBloqueado;
+let podeEditar =
   usuarioAutenticado &&
   !usuarioBloqueado &&
   (perfil === "administrador" || perfil === "editor");
-const podeExcluir =
+let podeExcluir =
   usuarioAutenticado && !usuarioBloqueado && perfil === "administrador";
 
 console.log("Perfil principal:", perfil);
@@ -15,21 +15,21 @@ console.log("Pode visualizar:", podeVisualizar);
 console.log("Pode editar:", podeEditar);
 console.log("Pode excluir:", podeExcluir);
 
-const administradorAutenticado = true;
-const administradorBloqueado = false;
-const administradorPodeExcluir =
+let administradorAutenticado = true;
+let administradorBloqueado = false;
+let administradorPodeExcluir =
   administradorAutenticado && !administradorBloqueado && "administrador" === "administrador";
 
-const visitanteAutenticado = true;
-const visitanteBloqueado = false;
-const visitantePodeEditar =
+let visitanteAutenticado = true;
+let visitanteBloqueado = false;
+let visitantePodeEditar =
   visitanteAutenticado &&
   !visitanteBloqueado &&
   ("visitante" === "administrador" || "visitante" === "editor");
 
-const editorBloqueadoAutenticado = true;
-const editorBloqueado = true;
-const editorBloqueadoPodeVisualizar = editorBloqueadoAutenticado && !editorBloqueado;
+let editorBloqueadoAutenticado = true;
+let editorBloqueado = true;
+let editorBloqueadoPodeVisualizar = editorBloqueadoAutenticado && !editorBloqueado;
 
 console.log("Administrador autenticado pode excluir:", administradorPodeExcluir);
 console.log("Visitante autenticado pode editar:", visitantePodeEditar);

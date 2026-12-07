@@ -1,10 +1,10 @@
-const quantidadeEmEstoque = 25;
-const quantidadeSolicitada = 8;
+let quantidadeEmEstoque = 25;
+let quantidadeSolicitada = 8;
 
-const existeProdutoEmEstoque = quantidadeEmEstoque > 0;
-const quantidadeSolicitadaEhValida = quantidadeSolicitada > 0;
-const estoqueEhSuficiente = quantidadeSolicitada <= quantidadeEmEstoque;
-const compraConsomeTodoEstoque = quantidadeSolicitada === quantidadeEmEstoque;
+let existeProdutoEmEstoque = quantidadeEmEstoque > 0;
+let quantidadeSolicitadaEhValida = quantidadeSolicitada > 0;
+let estoqueEhSuficiente = quantidadeSolicitada <= quantidadeEmEstoque;
+let compraConsomeTodoEstoque = quantidadeSolicitada === quantidadeEmEstoque;
 
 console.log("Existe produto em estoque:", existeProdutoEmEstoque);
 console.log("Quantidade solicitada é maior que zero:", quantidadeSolicitadaEhValida);
